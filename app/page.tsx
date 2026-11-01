@@ -24,7 +24,7 @@ export default function Home() {
                 NatWest Mortgages ChatGPT App
               </Link>
               <p className="secondary-text">
-                The UK's first ChatGPT app from a bank that helps customers
+                The UK&apos;s first ChatGPT app from a bank that helps customers
                 explore mortgages conversationally.
               </p>
             </div>
