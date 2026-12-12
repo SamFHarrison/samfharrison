@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { articleList } from "../writing/[slug]/articles";
+import { articleList } from "./articles";
 import { ROUTES } from "../lib/contants";
 import NavLink from "../lib/components/HomeLink/NavLink";
 
@@ -18,7 +18,7 @@ export default function Notes() {
         {articleList.map((article) => {
           return (
             <li key={article.slug}>
-              <Link href={`${ROUTES.Writing}/${article.slug}`}>
+              <Link href={`${ROUTES.Notes}/${article.slug}`}>
                 {article.title}
               </Link>
             </li>
