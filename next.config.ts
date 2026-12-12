@@ -3,6 +3,9 @@ import createMDX from "@next/mdx";
 
 const nextConfig: NextConfig = {
   pageExtensions: ["mdx", "ts", "tsx"],
+  experimental: {
+    agentUpgrade: "security",
+  },
 };
 
 const withMDX = createMDX({});
