@@ -508,7 +508,7 @@ export default function Page() {
           </div>
         </li>
       </ul>
-      <p className="secondary-text note-credit">
+      <p className="secondary-text">
         <em>Inspired by Chris Williamson&apos;s reflection framework</em>
       </p>
     </>
