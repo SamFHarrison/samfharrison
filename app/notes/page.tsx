@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { articleList } from "../writing/[slug]/articles";
+import { articleList } from "../writing/articles";
 import { ROUTES } from "../lib/contants";
 import NavLink from "../lib/components/HomeLink/NavLink";
 
