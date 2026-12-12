@@ -1,10 +1,10 @@
-.writing :not(pre) > code {
+.note-article :not(pre) > code {
   background-color: var(--sfh-gen-color-bg-surface);
   padding: 0.2rem 0.3rem;
   border-radius: 0.25rem;
 }
 
-.writing pre {
+.note-article pre {
   box-sizing: border-box;
   margin: 0.5em 0;
   padding: 0.75rem 1rem;
@@ -15,11 +15,11 @@
   border-radius: 0.5rem;
 }
 
-.writing pre > code {
+.note-article pre > code {
   color: inherit;
   line-height: 120%;
 }
 
-.writing .writing-credit {
+.note-article .note-credit {
   padding: 0.5rem 0;
 }

@@ -80,7 +80,7 @@ export default function Page() {
         </li>
       </ul>
       <p>*Get Shit Done</p>
-      <p className="secondary-text writing-credit">
+      <p className="secondary-text note-credit">
         <em>
           Inspired by{" "}
           <a
