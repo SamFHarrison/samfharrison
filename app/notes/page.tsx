@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { articleList } from "./articles";
-import { ROUTES } from "../lib/contants";
+import { ROUTES } from "../lib/constants";
 import NavLink from "../lib/components/HomeLink/NavLink";
 
 export default function Notes() {

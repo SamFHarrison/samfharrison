@@ -1,4 +1,4 @@
-import { LINKS } from "../../contants";
+import { LINKS } from "../../constants";
 import { SocialLink } from "../SocialLink";
 import "./Footer.css";
 
