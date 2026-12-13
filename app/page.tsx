@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { articleList } from "./notes/articles";
-import { LINKS, ROUTES } from "./lib/contants";
+import { LINKS, ROUTES } from "./lib/constants";
 import "./page.css";
 import NavLink from "./lib/components/HomeLink/NavLink";
 

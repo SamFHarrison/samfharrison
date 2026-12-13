@@ -1,5 +1,11 @@
 import Link from "next/link";
-import { ROUTES } from "../lib/contants";
+
+const routes = {
+  Home: "/aoc",
+  SecretEntrance: "/secret-entrance",
+  GiftShop: "/gift-shop",
+  Lobby: "/lobby",
+};
 
 export default function AdventOfCode() {
   return (
@@ -14,19 +20,19 @@ export default function AdventOfCode() {
       <h2>2025</h2>
       <ol>
         <li>
-          <Link href={ROUTES.AoC.Home + ROUTES.AoC.SecretEntrance}>
+          <Link href={routes.Home + routes.SecretEntrance}>
             Day 1: Secret Entrance
           </Link>
         </li>
 
         <li>
-          <Link href={ROUTES.AoC.Home + ROUTES.AoC.GiftShop}>
+          <Link href={routes.Home + routes.GiftShop}>
             Day 2: Gift Shop
           </Link>
         </li>
 
         <li>
-          <Link href={ROUTES.AoC.Home + ROUTES.AoC.Lobby}>Day 3: Lobby</Link>
+          <Link href={routes.Home + routes.Lobby}>Day 3: Lobby</Link>
         </li>
       </ol>
     </>

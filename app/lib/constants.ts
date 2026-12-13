@@ -11,10 +11,4 @@ export const LINKS = {
 export const ROUTES = {
   Home: "/",
   Notes: "/notes",
-  AoC: {
-    Home: "/aoc",
-    SecretEntrance: "/secret-entrance",
-    GiftShop: "/gift-shop",
-    Lobby: "/lobby",
-  },
 };
