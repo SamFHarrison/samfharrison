@@ -1,9 +1,4 @@
-import {
-  GitHubIcon,
-  InstagramIcon,
-  LinkedInIcon,
-  XIcon,
-} from "./SocialIcons";
+import { GitHubIcon, InstagramIcon, LinkedInIcon, XIcon } from "./SocialIcons";
 import "./SocialLink.css";
 
 const icons = {
@@ -24,12 +19,7 @@ export default function SocialLink({ href, icon }: SocialLinkProps) {
   const { component: Icon, label } = icons[icon];
 
   return (
-    <a
-      target="_blank"
-      href={href}
-      className="social-link"
-      aria-label={label}
-    >
+    <a target="_blank" href={href} className="social-link" aria-label={label}>
       <Icon />
     </a>
   );

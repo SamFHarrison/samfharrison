@@ -9,10 +9,7 @@ export default function Page() {
           <div>
             <strong>
               Slap on{" "}
-              <a
-                target="_blank"
-                href="https://youtu.be/MH6TJU0qWoY?si=DsIdqt8oQMRezl3U"
-              >
+              <a target="_blank" href="https://youtu.be/MH6TJU0qWoY?si=DsIdqt8oQMRezl3U">
                 Lucky Man by The Verve
               </a>
               .
@@ -54,17 +51,11 @@ export default function Page() {
             <br />
             <em>
               Either with{" "}
-              <a
-                target="_blank"
-                href="https://youtu.be/KyfUysrNaco?si=Oj8AglpZZfk4Dr26"
-              >
+              <a target="_blank" href="https://youtu.be/KyfUysrNaco?si=Oj8AglpZZfk4Dr26">
                 Naval Ravikant
               </a>{" "}
               or{" "}
-              <a
-                target="_blank"
-                href="https://youtu.be/BQHo-z-pA8E?si=YSzTaTWvtkFBvkBj"
-              >
+              <a target="_blank" href="https://youtu.be/BQHo-z-pA8E?si=YSzTaTWvtkFBvkBj">
                 Alain de Botton
               </a>
               .

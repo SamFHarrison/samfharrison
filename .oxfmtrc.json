@@ -1,0 +1,5 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": ["archive/**", "AGENTS.md", "package-lock.json"],
+  "sortPackageJson": false
+}

@@ -18,9 +18,7 @@ export default function Notes() {
         {articleList.map((article) => {
           return (
             <li key={article.slug}>
-              <Link href={`${ROUTES.Notes}/${article.slug}`}>
-                {article.title}
-              </Link>
+              <Link href={`${ROUTES.Notes}/${article.slug}`}>{article.title}</Link>
             </li>
           );
         })}
