@@ -10,8 +10,8 @@ export default function Home() {
       <h1 className="home-heading">Sam F-Harrison</h1>
       <hr />
       <p>
-        Frontend Software Engineer building web applications, design systems,
-        developer tools, and novel interfaces.
+        Frontend Software Engineer building web applications, design systems, developer tools, and
+        novel interfaces.
       </p>
 
       <section>
@@ -20,24 +20,20 @@ export default function Home() {
         <ul>
           <li>
             <div className="list-wrapper">
-              <Link href={LINKS.NatWestChatGPTApp}>
-                NatWest Mortgages ChatGPT App
-              </Link>
+              <Link href={LINKS.NatWestChatGPTApp}>NatWest Mortgages ChatGPT App</Link>
               <p className="secondary-text">
-                The UK&apos;s first ChatGPT app from a bank that helps customers
-                explore mortgages conversationally.
+                The UK&apos;s first ChatGPT app from a bank that helps customers explore mortgages
+                conversationally.
               </p>
             </div>
           </li>
 
           <li>
             <div className="list-wrapper">
-              <Link href={LINKS.ThemeManagerLibrary}>
-                @bigsams/theme-manager
-              </Link>
+              <Link href={LINKS.ThemeManagerLibrary}>@bigsams/theme-manager</Link>
               <p className="secondary-text">
-                Open-source React theming library designed to support scalable
-                design-system architecture.
+                Open-source React theming library designed to support scalable design-system
+                architecture.
               </p>
             </div>
           </li>
@@ -55,9 +51,7 @@ export default function Home() {
           {articleList.slice(0, 5).map((article) => {
             return (
               <li key={article.slug}>
-                <Link href={`${ROUTES.Notes}/${article.slug}`}>
-                  {article.title}
-                </Link>
+                <Link href={`${ROUTES.Notes}/${article.slug}`}>{article.title}</Link>
               </li>
             );
           })}
